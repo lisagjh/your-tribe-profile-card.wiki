@@ -8,5 +8,6 @@ Dit is de breakdown schets gebaseerd op dat zelfde ontwerp, met 2 verschillende 
 ![thumbnail_IMG_2311](https://github.com/lisagjh/your-tribe-profile-card/assets/131701505/63a4405c-aafe-4385-a098-c0d3ce784ed5)
 ![thumbnail_IMG_2309](https://github.com/lisagjh/your-tribe-profile-card/assets/131701505/47874ac3-34f0-4a5c-88cc-6f3a9bc33157)
 
-Deze schetsen zijn na de visuele hierarchie workshop. Hier heb ik meer gekeken naar wat ik wil dat mensen als eerst zien, en dus mijn naam en foto wat groter gemaakt en beide helemaal bovenaan te zetten. Ook heb ik gekozen om niet alle informatie in een keer te laten zien, maar om hier aparte tabs voor te gebruiken. Zo is er ook wat meer interactie.
+Deze schetsen zijn na de visuele hiërarchie workshop. Hier heb ik meer gekeken naar wat ik wil dat mensen als eerst zien, en dus mijn naam en foto wat groter gemaakt en beide helemaal bovenaan te zetten. Ook heb ik gekozen om niet alle informatie in een keer te laten zien, maar om hier aparte tabs voor te gebruiken. Zo is er ook wat meer interactie.
+Ik heb bij de visuele hiërarchie gelet vooral de grootte en positie toegepast, de witruimte, kleur en contrast heb ik wat minder opgelet. 
 
