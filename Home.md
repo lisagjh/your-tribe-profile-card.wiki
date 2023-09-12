@@ -5,6 +5,10 @@ Deze foto is de schets van de eerste dag. Bij deze schetsen zijn mijn naam en fo
 ![thumbnail_IMG_2308](https://github.com/lisagjh/your-tribe-profile-card/assets/131701505/6f6eb2b8-b5c1-45fa-90f9-d828ab0ef907)
 Dit is de breakdown schets gebaseerd op dat zelfde ontwerp, met 2 verschillende versies. Ik heb veel van deze elementen gebruikt in het uiteindelijke ontwerp.
 
+![Screenshot 2023-09-12 at 10-27-25 Profilecard versie 1](https://github.com/lisagjh/your-tribe-profile-card/assets/131701505/67814469-e052-4b1c-93a3-5dedefbda800)
+Dit was het eindproduct van de eerste versie.
+
+
 ![thumbnail_IMG_2311](https://github.com/lisagjh/your-tribe-profile-card/assets/131701505/63a4405c-aafe-4385-a098-c0d3ce784ed5)
 ![thumbnail_IMG_2309](https://github.com/lisagjh/your-tribe-profile-card/assets/131701505/47874ac3-34f0-4a5c-88cc-6f3a9bc33157)
 
