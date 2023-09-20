@@ -21,12 +21,14 @@ Ook te bekijken via:
 Deze schetsen zijn na de visuele hiërarchie workshop. Hier heb ik meer gekeken naar wat ik wil dat mensen als eerst zien, en dus mijn naam en foto wat groter gemaakt en beide helemaal bovenaan te zetten. Ook heb ik gekozen om niet alle informatie in een keer te laten zien, maar om hier aparte tabs voor te gebruiken. Op de schets heb ik 2 tabs, in het eindproduct 3. Op deze manier is er meer ruimte voor alle informatie en is er ook wat meer interactie.
 Ik heb bij de visuele hiërarchie gelet vooral de grootte en positie toegepast, de witruimte, kleur en contrast heb ik wat minder opgelet.
 Voor deze versie had ik ook een beetje JavaScript nodig. Hier had ik nog geen kennis van, dus heb ik [dit voorbeeld](https://www.w3schools.com/howto/howto_js_tabs.asp) van w3schools gebruikt. 
-Uiteindelijk heb ik ook nog het font van mijn naam aangepast, zodat het er nog wat interessanter uitziet. Wat mij niet was opgevallen was dat de Li ook wel een beetje op een U lijkt zo, maar ik hoop dat mensen het gewoon als Lisa lezen. 
 
 # Integreren
+Uiteindelijk heb ik ook nog het font van mijn naam aangepast, zodat het er nog wat interessanter uitziet. Wat mij niet was opgevallen was dat de Li ook wel een beetje op een U lijkt zo, maar ik hoop dat mensen het gewoon als Lisa lezen. 
 
 
 # Testen
+En dan hier het eind product:
+![card-lisa](https://github.com/lisagjh/your-tribe-profile-card/assets/131701505/1260f454-dd19-45ee-90cf-551d65b96995)
 
 
 ***
