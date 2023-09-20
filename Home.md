@@ -5,13 +5,16 @@ Tijdens deze sprint hebben we in week 1 gewerkt aan een profilecard. Tijdens de 
 Hieronder is een schets van de eerste dag te zien. Hier zijn mijn naam en foto een stuk kleiner dan op de schetsen na de workshop visuele hiërarchie.
 ![thumbnail_IMG_2307](https://github.com/lisagjh/your-tribe-profile-card/assets/131701505/f3129c2f-22ff-4961-b7c1-821da101289e)
 
-
 ![thumbnail_IMG_2308](https://github.com/lisagjh/your-tribe-profile-card/assets/131701505/6f6eb2b8-b5c1-45fa-90f9-d828ab0ef907)
 Dit is de breakdown schets gebaseerd op dat zelfde ontwerp, met 2 verschillende versies. Ik heb veel van deze elementen gebruikt in het uiteindelijke ontwerp.
 
 
 # Bouwen
-Zoals ik al zei, was ik tijdens de zomer al begonnen met een eerste versie. Deze heb ik gebruikt als een beginsel voor de uiteindelijke eerste versie. 
+Zoals ik al zei, was ik tijdens de zomer al begonnen met een eerste versie. Deze heb ik gebruikt als een beginsel voor de uiteindelijke eerste versie. Dit is daar het eindproduct van:
+![Screenshot 2023-09-12 at 10-27-25 Profilecard versie 1](https://github.com/lisagjh/your-tribe-profile-card/assets/131701505/a0369d44-2ad2-4237-b217-1b01720c57d3)
+Ook te bekijken via:
+ https://lisagjh.github.io/your-tribe-profile-card/profilecard-versie-1/versie1.html
+
 
 # Integreren
 
@@ -24,8 +27,7 @@ Zoals ik al zei, was ik tijdens de zomer al begonnen met een eerste versie. Deze
 ***
 
 
-![Screenshot 2023-09-12 at 10-27-25 Profilecard versie 1](https://github.com/lisagjh/your-tribe-profile-card/assets/131701505/a0369d44-2ad2-4237-b217-1b01720c57d3)
-Dit was het eindproduct van de eerste versie.
+
 
 
 ![thumbnail_IMG_2311](https://github.com/lisagjh/your-tribe-profile-card/assets/131701505/63a4405c-aafe-4385-a098-c0d3ce784ed5)
