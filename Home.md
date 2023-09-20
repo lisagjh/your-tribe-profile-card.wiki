@@ -30,6 +30,8 @@ Uiteindelijk heb ik ook nog het font van mijn naam aangepast, zodat het er nog w
 En dan hier het eind product:
 ![card-lisa](https://github.com/lisagjh/your-tribe-profile-card/assets/131701505/1260f454-dd19-45ee-90cf-551d65b96995)
 
+Ik heb niet veel issues gehad bij mijn profilecard. Alleen dat ik per ongeluk 2 head's had. Dit kwam waarschijnlijk doordat ik een deel van de code van versie 1 had gekopieerd en geplakt, en niet had gezien dat ik de head ook nog een keer plakte. Wel opgelost!
+
 
 ***
 
