@@ -1,3 +1,21 @@
+# Analyseren
+
+
+# Ontwerpen
+
+
+# Bouwen
+
+
+# Integreren
+
+
+# Testen
+
+
+
+
+***
 
 ![thumbnail_IMG_2307](https://github.com/lisagjh/your-tribe-profile-card/assets/131701505/f3129c2f-22ff-4961-b7c1-821da101289e)
 Deze foto is de schets van de eerste dag. Bij deze schetsen zijn mijn naam en foto een stuk kleiner dan bij de schetsen na de workshop visuele hiërarchie. 
